@@ -21,7 +21,7 @@ Would return Latex Result:
 ```
 
 ### Documentation:
-- [matrix](docs/index.html)
+- [matrix](matrix.md)
 
 ### Contribute:
 - [Git](https://github.com/anselmstordeur/data-to-latex.git)
