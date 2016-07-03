@@ -25,7 +25,3 @@ Would return Latex Result:
 ### Documentation:
 - [matrix](matrix)
 
-### [Contribute](contribute)
-
-### LICENSE
-- [License](https://github.com/anselmstordeur/data-to-latex/blob/master/LICENSE)
