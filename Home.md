@@ -7,6 +7,7 @@ Dependencies:
 - ES6 compatible Javascript ([compatibility table](https://kangax.github.io/compat-table/es6/))
 
 Usage: 
+install using `npm install data-to-latex`
 ```javascript
 const dataToLatex = require('data-to-latex');
 dataToLatex.matrix.formattedTabular([0, 2, 3, 'string'], 2, {caption: 'My Caption'});
