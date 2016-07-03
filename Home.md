@@ -9,7 +9,7 @@ Dependencies:
 Usage: 
 ```javascript
 const dataToLatex = require('data-to-latex');
-console.log(dataToLatex.matrix.formattedTabular([0, 2, 3, 'string'], 2, 'My Caption'));
+dataToLatex.matrix.formattedTabular([0, 2, 3, 'string'], 2, {caption: 'My Caption'});
 ```
 Would return Latex Result:
 ```
@@ -23,8 +23,7 @@ Would return Latex Result:
 ### Documentation:
 - [matrix](matrix)
 
-### Contribute:
-- [Git](https://github.com/anselmstordeur/data-to-latex.git)
+### [Contribute](contribute)
 
 ### LICENSE
-- [License](LICENSE)
+- [License](https://github.com/anselmstordeur/data-to-latex/blob/master/LICENSE)
