@@ -21,7 +21,3 @@ Would return Latex Result:
 3 & string
 \end{tabular}\)
 ```
-
-### Documentation:
-- [matrix](matrix)
-
