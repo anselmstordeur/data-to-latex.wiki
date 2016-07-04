@@ -24,7 +24,7 @@ Takes an array as matrix and converts it to an latex Tabular.
 
 **options.vLines**: `Array.&lt;boolean&gt;`, an array which elements say if a vertical line should be printed left of a column. To get a fully closed tabular the array has to be filled with (columns + 1) true statements.
 
-**Returns**: `string`, - Latex Tabular
+**Returns**: `string`, Latex Tabular
 
 
 
