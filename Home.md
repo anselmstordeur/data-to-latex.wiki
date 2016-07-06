@@ -9,7 +9,6 @@ Dependencies:
 Usage:  
 
 install using `npm install data-to-latex`
-install using `npm install data-to-latex`
 ```javascript
 const dataToLatex = require('data-to-latex');
 
