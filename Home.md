@@ -67,7 +67,7 @@ let exampleData = [
   "Branch", "2014-05-24T04:39:57 -02:00", 51.612881, -165.472281, [28.3879, 21.2844]
 ];
 
-// convert each array into tabular
+// create a subTabular for each array in the data
 exampleData = exampleData.map(function (item) {
   if(Array.isArray(item)){
     return dataToLatex.formattedTabular(item, 2, {
@@ -142,5 +142,5 @@ Branch & 2014-05-24T04:39:57 -02:00 & 51.612881 & -165.472281 & \begin{tabular}{
 \end{table}
 \end{document}
 ```
-Pdf file:
+Pdf file: (Note the sub-tabular in the Measurements column)
 ![alt text](https://raw.githubusercontent.com/wiki/anselmstordeur/data-to-latex/pdf2.png)
