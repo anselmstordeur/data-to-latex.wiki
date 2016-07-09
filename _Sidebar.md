@@ -3,5 +3,7 @@
 - [basic](basic)
 - [matrix](matrix)
 
-### Home
-- [Home](Home)
+### Project
+- [Home](../Home)
+- [Contribute](../contribute)
+- [License](https://github.com/anselmstordeur/data-to-latex/blob/master/LICENSE)|
